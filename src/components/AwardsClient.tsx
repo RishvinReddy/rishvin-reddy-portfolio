@@ -98,7 +98,8 @@ export default function AwardsClient() {
               </p>
               <div className="flex flex-wrap gap-3">
                 <span className="px-4 py-2 rounded-full text-sm font-semibold bg-white/60 dark:bg-white/10 text-gray-800 dark:text-gray-200 border border-gray-200 dark:border-white/10 backdrop-blur-sm">Class 14-02</span>
-                <span className="px-4 py-2 rounded-full text-sm font-semibold bg-white/60 dark:bg-white/10 text-gray-800 dark:text-gray-200 border border-gray-200 dark:border-white/10 backdrop-blur-sm">IoT Hardware</span>
+                <span className="px-4 py-2 rounded-full text-sm font-semibold bg-white/60 dark:bg-white/10 text-gray-800 dark:text-gray-200 border border-gray-200 dark:border-white/10 backdrop-blur-sm">Serial No. 210952</span>
+                <span className="px-4 py-2 rounded-full text-sm font-semibold bg-white/60 dark:bg-white/10 text-gray-800 dark:text-gray-200 border border-gray-200 dark:border-white/10 backdrop-blur-sm">Reg. 19 Aug 2025 · Issued 13 Oct 2025</span>
                 <span className="px-4 py-2 rounded-full text-sm font-semibold bg-emerald-100 dark:bg-emerald-500/20 text-emerald-800 dark:text-emerald-300 border border-emerald-300 dark:border-emerald-500/30 backdrop-blur-sm">Granted & Registered</span>
               </div>
             </div>

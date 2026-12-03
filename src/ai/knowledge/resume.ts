@@ -414,7 +414,7 @@ export const patentKnowledge: Patent = {
 
   number: "470097-001",
 
-  jurisdiction: "Government of India",
+  jurisdiction: "Patent Office, Government of India (Class 14-02 · Serial No. 210952)",
 
   role: "Co-Inventor",
 
@@ -429,6 +429,9 @@ export const patentKnowledge: Patent = {
   category: "IoT & Connected Systems",
 
   status: "Granted",
+
+  filingDate: "2025-08-19",
+  grantDate: "2025-10-13",
 
   description:
     "An IoT-focused invention concerning connected-device architecture and communication between intelligent devices and cloud infrastructure, with emphasis on secure telemetry, device connectivity, authentication, and scalable connected systems.",

@@ -899,7 +899,7 @@ export default function LinkedInClient() {
               Registered Design Patent · Govt. of India
             </span>
             <span className="text-xs font-bold text-amber-700 dark:text-amber-400">
-              Design No. 470097-001 · Active
+              Design No. 470097-001 · Class 14-02 · Active
             </span>
           </div>
 

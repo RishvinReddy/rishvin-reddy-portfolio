@@ -213,8 +213,8 @@ export const certifications: CertificationEntry[] = [
     id: 'patent-iot-device',
     title: 'Government of India Registered Design Patent — IoT Connectivity Device',
     issuer: 'Patent Office, Government of India',
-    date: 'Aug 2025 · Active',
-    credentialId: 'Design No. 470097-001',
+    date: 'Aug 2025 (Issued Oct 2025) · Active',
+    credentialId: 'Design No. 470097-001 · Class 14-02 · Serial No. 210952',
     credentialUrl: '/assets/certificates/CERTIFICATE.pdf',
     type: 'Patent',
     description:

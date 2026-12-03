@@ -75,7 +75,7 @@ export const linkedinPosts: LinkedInPost[] = [
     excerpt:
       'Proud to share that our design for an "IoT Connectivity Device" has been officially granted and registered by the Patent Office, Government of India (Design No. 470097-001). This hardware interface addresses authenticated device-to-cloud telemetry in critical sensor networks, combining hardware security safeguards with real-time connectivity.',
     category: 'Achievement',
-    publishedAt: '2025-08-15',
+    publishedAt: '2025-10-13',
     url: 'https://www.linkedin.com/in/rishvinreddy/',
     tags: ['Patent', 'IoT', 'HardwareDesign', 'EmbeddedSystems', 'GovtOfIndia'],
     readTime: '3 min read'

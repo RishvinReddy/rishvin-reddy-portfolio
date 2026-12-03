@@ -109,7 +109,7 @@ export function getRecruiterSummary(): RecruiterSummary {
     cgpa: profileKnowledge.cgpa,
     degrees: educationKnowledge.map((e) => `${e.degree} — ${e.institution}`),
     topHighlights: [
-      "Granted Indian Patent No. 470097-001 (IoT Real-Time Physical Resource Monitoring)",
+      "Granted Indian Design Patent No. 470097-001 (IoT Connectivity Device, Class 14-02)",
       "Founder of Rishvin Labs & creator of 8+ full-stack and systems architectures",
       "Published IEEE research author & Certified Pega System Architect",
       "4 verified tech lead & professor recommendations on LinkedIn"

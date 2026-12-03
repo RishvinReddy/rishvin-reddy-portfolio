@@ -1551,7 +1551,7 @@ export default async function Home() {
                     </div>
                     <div className="flex flex-col items-center px-5 py-3 bg-white/90 gap-0.5 border-x border-amber-200/40">
                       <div className="text-[9px] font-black text-amber-500/70 uppercase tracking-widest">Class</div>
-                      <div className="text-base font-black text-slate-800">IoT</div>
+                      <div className="text-base font-black text-slate-800">14-02</div>
                     </div>
                     <div className="flex flex-col items-center px-5 py-3 bg-white/90 gap-0.5">
                       <div className="text-[9px] font-black text-amber-500/70 uppercase tracking-widest">Status</div>
