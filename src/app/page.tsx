@@ -8,6 +8,40 @@ import React from 'react';
 import ProfileModalController from '@/components/ProfileModalController';
 import { CodedIntro } from "@/components/CodedIntro";
 import {
+  ArrowRight,
+  ArrowUpRight,
+  Code2,
+  FileText,
+  Medal,
+  Orbit,
+  Rocket,
+} from "lucide-react";
+import {
+  Arduino,
+  CPlusplus,
+  Docker,
+  Flask,
+  Javascript,
+  Mysql,
+  Nodejs,
+  Python,
+  Typescript,
+  _React,
+} from "@dev.icons/react/mono";
+
+const technologies = [
+  { name: "Python", Icon: Python },
+  { name: "TypeScript", Icon: Typescript },
+  { name: "JavaScript", Icon: Javascript },
+  { name: "React", Icon: _React },
+  { name: "Node.js", Icon: Nodejs },
+  { name: "C++", Icon: CPlusplus },
+  { name: "Arduino", Icon: Arduino },
+  { name: "MySQL", Icon: Mysql },
+  { name: "Flask", Icon: Flask },
+  { name: "Docker", Icon: Docker },
+];
+import {
   HandUnderline,
   HandCircle,
   HandwrittenNote,
@@ -663,35 +697,35 @@ export default async function Home() {
             </div>
 
             {/* ── Hero Card ── */}
-            <div id="heroPrimaryCard" className="relative z-10 bg-white border border-slate-900 rounded-3xl shadow-[0_20px_60px_-15px_rgba(0,0,0,0.15)] overflow-hidden w-full px-8 sm:px-12 lg:px-16 xl:px-20 py-8 lg:py-12">
+            <div id="heroPrimaryCard" className="relative z-10 bg-white border border-slate-900 rounded-3xl shadow-[0_20px_60px_-15px_rgba(0,0,0,0.15)] overflow-hidden w-full px-6 sm:px-10 lg:px-14 xl:px-16 py-10 sm:py-12 lg:py-14">
 
               {/* Subtle radial gradient inside card */}
               <div className="pointer-events-none absolute inset-0 bg-[radial-gradient(ellipse_at_top_right,_var(--tw-gradient-stops))] from-stone-50/80 via-white to-slate-50/60 -z-0"></div>
 
-            <div className="grid lg:grid-cols-[1.18fr_0.82fr] xl:grid-cols-[1.2fr_0.8fr] gap-8 lg:gap-12 xl:gap-16 items-center relative z-10 w-full">
+            <div className="grid lg:grid-cols-[1.15fr_0.85fr] xl:grid-cols-[1.18fr_0.82fr] gap-10 lg:gap-12 xl:gap-16 items-center relative z-10 w-full">
 
               {/*  Left: Hero Text */}
               <div className="flex flex-col justify-center max-w-4xl xl:max-w-5xl mx-auto lg:mx-0 order-2 lg:order-1 text-center lg:text-left">
 
                 {/* Availability Badge */}
-                <div className="hidden sm:inline-flex w-fit mx-auto lg:mx-0 items-center gap-2 px-3 py-1 rounded-full border border-emerald-200/50 bg-emerald-50 text-emerald-600 mb-6 shadow-2xl">
-                  <span className="relative flex h-1.5 w-1.5">
+                <div className="inline-flex w-fit mx-auto lg:mx-0 items-center gap-2 px-3.5 py-1.5 rounded-full border border-emerald-200/70 bg-emerald-50/90 text-emerald-700 mb-6 shadow-sm">
+                  <span className="relative flex h-2 w-2">
                     <span className="animate-ping absolute inline-flex h-full w-full rounded-full bg-emerald-400 opacity-75"></span>
-                    <span className="relative inline-flex rounded-full h-1.5 w-1.5 bg-emerald-500"></span>
+                    <span className="relative inline-flex rounded-full h-2 w-2 bg-emerald-500"></span>
                   </span>
                   <span id="heroAvailBadge" className="text-xs font-semibold tracking-wide">Open to full-time roles</span>
                 </div>
 
                 {/* Typography Hierarchy */}
                 <div className="flex flex-col gap-2 mb-7">
-                  <div className="flex items-center justify-center lg:justify-start gap-3">
+                  <div className="flex flex-wrap items-center justify-center lg:justify-start gap-3">
                     <span className="text-xl sm:text-2xl lg:text-3xl font-medium text-slate-500 tracking-tight">Hi, I&apos;m</span>
-                    <HandwrittenNote rotation={-2} color="blue" className="hidden sm:inline-flex">
+                    <HandwrittenNote rotation={-2} color="blue" className="inline-flex">
                       Engineering with intent.
                     </HandwrittenNote>
                   </div>
                   <div className="relative inline-block w-fit mx-auto lg:mx-0">
-                    <h1 className="text-5xl sm:text-6xl lg:text-[clamp(3.5rem,5.5vw,5.5rem)] font-bold tracking-tight text-slate-900 leading-[1.05] font-editorial">
+                    <h1 className="text-4xl sm:text-6xl lg:text-[clamp(3.25rem,5vw,5.25rem)] font-bold tracking-tight text-slate-900 leading-[1.05] font-editorial">
                       Erolla Rishvin Reddy
                     </h1>
                     <HandUnderline className="w-full h-3.5 -mt-1 text-[#f20d46]/75" strokeWidth={2.8} />
@@ -699,32 +733,40 @@ export default async function Home() {
                 </div>
 
                 {/* Credential Cards (Standardized) */}
-                <div className="mb-[26px] flex flex-col sm:flex-row items-center justify-center lg:justify-start gap-5">
+                <div className="mb-7 flex flex-col sm:flex-row items-center justify-center lg:justify-start gap-4">
 
                   {/* Patent Holder Badge */}
-                  <a href="#patent-section" className="group flex items-center gap-4 w-full sm:w-auto px-5 py-3 rounded-full border border-slate-200 bg-white hover:bg-slate-50 hover:border-slate-300 transition-all duration-200 shadow-2xl">
-                    <div className="flex items-center justify-center w-10 h-10 rounded-full bg-yellow-50 text-yellow-600 text-lg">
-                      🏅
+                  <a href="#patent-section" className="group flex items-center gap-3.5 w-full sm:w-auto px-5 py-3 rounded-full border border-slate-200/90 bg-white hover:bg-slate-50 hover:border-slate-300 transition-all duration-200 shadow-sm hover:shadow-md">
+                    <div className="flex h-10 w-10 shrink-0 items-center justify-center rounded-full border border-zinc-200 bg-zinc-50 text-zinc-700">
+                      <Medal
+                        size={18}
+                        strokeWidth={1.75}
+                        aria-hidden="true"
+                      />
                     </div>
                     <div className="flex flex-col leading-none text-left">
                       <span className="font-bold text-base text-slate-900">Patent Holder</span>
-                      <span className="text-[13px] font-medium text-slate-500 mt-0.5">Innovation & Research</span>
+                      <span className="text-[13px] font-medium text-slate-500 mt-1">Innovation &amp; Research</span>
                     </div>
-                    <svg xmlns="http://www.w3.org/2000/svg" className="w-5 h-5 text-slate-400 opacity-0 -translate-x-2 group-hover:opacity-100 group-hover:translate-x-0 transition-all duration-300 ml-2" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                    <svg xmlns="http://www.w3.org/2000/svg" className="w-4 h-4 text-slate-400 opacity-0 -translate-x-2 group-hover:opacity-100 group-hover:translate-x-0 transition-all duration-300 ml-1 shrink-0" fill="none" viewBox="0 0 24 24" stroke="currentColor">
                       <path strokeLinecap="round" strokeLinejoin="round" strokeWidth="2" d="M9 5l7 7-7 7" />
                     </svg>
                   </a>
 
                   {/* Founder Badge */}
-                  <a href="https://rishvin-labs.vercel.app" target="_blank" className="group flex items-center gap-4 w-full sm:w-auto px-5 py-3 rounded-full border border-slate-200 bg-white hover:bg-slate-50 hover:border-slate-300 transition-all duration-200 shadow-2xl">
-                    <div className="flex items-center justify-center w-10 h-10 rounded-full bg-red-50 text-red-500 text-lg">
-                      🚀
+                  <a href="https://rishvin-labs.vercel.app" target="_blank" rel="noopener noreferrer" className="group flex items-center gap-3.5 w-full sm:w-auto px-5 py-3 rounded-full border border-slate-200/90 bg-white hover:bg-slate-50 hover:border-slate-300 transition-all duration-200 shadow-sm hover:shadow-md">
+                    <div className="flex h-10 w-10 shrink-0 items-center justify-center rounded-full border border-zinc-200 bg-zinc-50 text-zinc-700">
+                      <Rocket
+                        size={18}
+                        strokeWidth={1.75}
+                        aria-hidden="true"
+                      />
                     </div>
                     <div className="flex flex-col leading-none text-left">
                       <span className="font-bold text-base text-slate-900">Founder</span>
-                      <span className="text-[13px] font-medium text-slate-500 mt-0.5">Rishvin Labs</span>
+                      <span className="text-[13px] font-medium text-slate-500 mt-1">Rishvin Labs</span>
                     </div>
-                    <svg xmlns="http://www.w3.org/2000/svg" className="w-5 h-5 text-slate-400 group-hover:text-red-500 transition-colors duration-300 ml-2" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                    <svg xmlns="http://www.w3.org/2000/svg" className="w-4 h-4 text-slate-400 group-hover:text-rose-500 transition-colors duration-300 ml-1 shrink-0" fill="none" viewBox="0 0 24 24" stroke="currentColor">
                       <path strokeLinecap="round" strokeLinejoin="round" strokeWidth="2" d="M14 3h7m0 0v7m0-7L10 14" />
                       <path strokeLinecap="round" strokeLinejoin="round" strokeWidth="2" d="M5 5v14h14" />
                     </svg>
@@ -737,7 +779,7 @@ export default async function Home() {
                   <span className="font-bold text-slate-900">Software Engineer</span> specializing in
                   <span className="font-semibold text-slate-900 border-b border-slate-300 pb-0.5 mx-1">Cybersecurity</span>,
                   <span className="font-semibold text-slate-900 border-b border-slate-300 pb-0.5 mx-1">IoT</span>,
-                  <span className="font-semibold text-slate-900 border-b border-slate-300 pb-0.5 mx-1">Full-Stack Development</span>, Blockchain, and scalable intelligent systems. Founder of <span className="font-bold text-slate-900">Rishvin Labs</span>.
+                  <span className="font-semibold text-slate-900 border-b border-slate-300 pb-0.5 mx-1">Full-Stack Development</span>, Blockchain, and scalable intelligent systems. Founder of <a href="https://rishvin-labs.vercel.app/" target="_blank" rel="noopener noreferrer" className="font-bold text-slate-900 underline decoration-slate-300 underline-offset-4 hover:text-primary hover:decoration-primary transition-colors">Rishvin Labs</a>.
                 </p>
 
                 {/*  Hidden SEO Clarification  */}
@@ -748,88 +790,117 @@ export default async function Home() {
                 </div>
 
                 {/* CTA Buttons */}
-                <div className="flex flex-wrap gap-4 justify-center lg:justify-start mb-[22px]">
+                <nav
+                  aria-label="Portfolio navigation"
+                  className="mb-[22px] flex flex-wrap items-center justify-center gap-3 lg:justify-start"
+                >
                   {/* Primary CTA */}
-                  <a href="#projects" className="inline-flex items-center justify-center px-6 py-2.5 text-[14px] font-bold text-white bg-slate-900 rounded-full hover:bg-slate-800 transition-colors shadow-xl hover:shadow-2xl">
+                  <a
+                    href="#projects"
+                    className="group inline-flex min-h-11 items-center justify-center gap-2 rounded-xl border border-zinc-900 bg-zinc-950 px-5 py-2.5 text-sm font-semibold text-white shadow-sm transition-all duration-200 hover:-translate-y-0.5 hover:bg-zinc-800 hover:shadow-md active:translate-y-0 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-zinc-900 focus-visible:ring-offset-2 motion-reduce:transition-none"
+                  >
                     View Projects
-                    <svg className="w-4 h-4 ml-2" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                      <path d="M17 8l4 4m0 0l-4 4m4-4H3" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" />
-                    </svg>
+                    <ArrowRight
+                      size={16}
+                      strokeWidth={2}
+                      aria-hidden="true"
+                      className="transition-transform duration-200 group-hover:translate-x-1"
+                    />
                   </a>
 
-                  {/* Secondary CTA (3D Universe) */}
-                  <a href="/universe" className="inline-flex items-center justify-center px-6 py-2.5 text-[14px] font-semibold text-white bg-slate-900 rounded-full hover:bg-slate-800 transition-colors shadow-xl hover:shadow-2xl">
-                    <svg className="w-4 h-4 mr-2 text-slate-300" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                      <path strokeLinecap="round" strokeLinejoin="round" strokeWidth="2" d="M14 10l-2 1m0 0l-2-1m2 1v2.5M20 7l-2 1m2-1l-2-1m2 1v2.5M14 4l-2-1-2 1M4 7l2-1M4 7l2 1M4 7v2.5M12 21l-2-1m2 1l2-1m-2 1v-2.5M6 18l-2-1v-2.5M18 18l2-1v-2.5" />
-                    </svg>
+                  {/* 3D Universe */}
+                  <a
+                    href="/universe"
+                    className="group inline-flex min-h-11 items-center justify-center gap-2 rounded-xl border border-zinc-200 bg-white px-5 py-2.5 text-sm font-semibold text-zinc-800 shadow-sm transition-all duration-200 hover:-translate-y-0.5 hover:border-zinc-300 hover:bg-zinc-50 hover:shadow-md active:translate-y-0 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-zinc-900 focus-visible:ring-offset-2 motion-reduce:transition-none"
+                  >
+                    <Orbit
+                      size={17}
+                      strokeWidth={1.8}
+                      aria-hidden="true"
+                      className="text-zinc-500 transition-colors group-hover:text-zinc-900"
+                    />
                     3D Universe
                   </a>
 
-                  {/* Supporting CTAs */}
-                  <a href="/resume" className="inline-flex items-center justify-center px-6 py-2.5 text-[14px] font-semibold text-white bg-slate-900 hover:bg-slate-800 rounded-full transition-colors shadow-xl hover:shadow-2xl">
+                  {/* Resume */}
+                  <a
+                    href="/resume"
+                    className="group inline-flex min-h-11 items-center justify-center gap-2 rounded-xl border border-zinc-200 bg-white px-5 py-2.5 text-sm font-semibold text-zinc-800 shadow-sm transition-all duration-200 hover:-translate-y-0.5 hover:border-zinc-300 hover:bg-zinc-50 hover:shadow-md active:translate-y-0 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-zinc-900 focus-visible:ring-offset-2 motion-reduce:transition-none"
+                  >
+                    <FileText
+                      size={16}
+                      strokeWidth={1.8}
+                      aria-hidden="true"
+                      className="text-zinc-500 transition-colors group-hover:text-zinc-900"
+                    />
                     Resume
                   </a>
-                  <a href="/ide" className="inline-flex items-center justify-center px-6 py-2.5 text-[14px] font-semibold text-white bg-slate-900 hover:bg-slate-800 rounded-full transition-colors shadow-xl hover:shadow-2xl">
-                    ProjectsIDE
+
+                  {/* Projects IDE */}
+                  <a
+                    href="/ide"
+                    className="group inline-flex min-h-11 items-center justify-center gap-2 rounded-xl border border-zinc-200 bg-white px-5 py-2.5 text-sm font-semibold text-zinc-800 shadow-sm transition-all duration-200 hover:-translate-y-0.5 hover:border-zinc-300 hover:bg-zinc-50 hover:shadow-md active:translate-y-0 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-zinc-900 focus-visible:ring-offset-2 motion-reduce:transition-none"
+                  >
+                    <Code2
+                      size={16}
+                      strokeWidth={1.8}
+                      aria-hidden="true"
+                      className="text-zinc-500 transition-colors group-hover:text-zinc-900"
+                    />
+                    Projects IDE
                   </a>
-                  <a href="https://rishvin-labs.vercel.app" target="_blank" rel="noopener noreferrer" className="inline-flex items-center justify-center px-6 py-2.5 text-[14px] font-semibold text-white bg-slate-900 hover:bg-slate-800 rounded-full transition-colors shadow-xl hover:shadow-2xl group">
+
+                  {/* Rishvin Labs */}
+                  <a
+                    href="https://rishvin-labs.vercel.app"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    aria-label="Rishvin Labs (opens in a new tab)"
+                    className="group inline-flex min-h-11 items-center justify-center gap-2 rounded-xl border border-zinc-200 bg-white px-5 py-2.5 text-sm font-semibold text-zinc-800 shadow-sm transition-all duration-200 hover:-translate-y-0.5 hover:border-zinc-300 hover:bg-zinc-50 hover:shadow-md active:translate-y-0 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-zinc-900 focus-visible:ring-offset-2 motion-reduce:transition-none"
+                  >
                     Rishvin Labs
-                    <svg className="w-4 h-4 ml-1.5 opacity-70 group-hover:opacity-100 transition-opacity" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                      <path strokeLinecap="round" strokeLinejoin="round" strokeWidth="2" d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14" />
-                    </svg>
+                    <ArrowUpRight
+                      size={16}
+                      strokeWidth={1.8}
+                      aria-hidden="true"
+                      className="text-zinc-500 transition-transform duration-200 group-hover:-translate-y-0.5 group-hover:translate-x-0.5 group-hover:text-zinc-900"
+                    />
                   </a>
-                </div>
+                </nav>
 
                 {/* Tech Stack Dock */}
-                <div className="flex justify-center lg:justify-start">
-                  <div className="flex flex-wrap gap-2.5 items-center bg-white border border-slate-200/60 p-3.5 rounded-[1.5rem] shadow-2xl">
-                    <div className="flex items-center justify-center w-12 h-12 rounded-xl hover:bg-slate-50 transition-colors cursor-default group" title="Python">
-                      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" className="w-6 h-6 grayscale opacity-60 group-hover:grayscale-0 group-hover:opacity-100 transition-all duration-300" alt="Python" />
-                    </div>
-                    <div className="flex items-center justify-center w-12 h-12 rounded-xl hover:bg-slate-50 transition-colors cursor-default group" title="TypeScript">
-                      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/typescript/typescript-original.svg" className="w-6 h-6 grayscale opacity-60 group-hover:grayscale-0 group-hover:opacity-100 transition-all duration-300" alt="TypeScript" />
-                    </div>
-                    <div className="flex items-center justify-center w-12 h-12 rounded-xl hover:bg-slate-50 transition-colors cursor-default group" title="JavaScript">
-                      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" className="w-6 h-6 grayscale opacity-60 group-hover:grayscale-0 group-hover:opacity-100 transition-all duration-300" alt="JavaScript" />
-                    </div>
-                    <div className="flex items-center justify-center w-12 h-12 rounded-xl hover:bg-slate-50 transition-colors cursor-default group" title="React">
-                      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" className="w-6 h-6 grayscale opacity-60 group-hover:grayscale-0 group-hover:opacity-100 transition-all duration-300" alt="React" />
-                    </div>
-                    <div className="flex items-center justify-center w-12 h-12 rounded-xl hover:bg-slate-50 transition-colors cursor-default group" title="Node.js">
-                      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nodejs/nodejs-original.svg" className="w-6 h-6 grayscale opacity-60 group-hover:grayscale-0 group-hover:opacity-100 transition-all duration-300" alt="Node.js" />
-                    </div>
-                    <div className="flex items-center justify-center w-12 h-12 rounded-xl hover:bg-slate-50 transition-colors cursor-default group" title="C++">
-                      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/cplusplus/cplusplus-original.svg" className="w-6 h-6 grayscale opacity-60 group-hover:grayscale-0 group-hover:opacity-100 transition-all duration-300" alt="C++" />
-                    </div>
-                    <div className="flex items-center justify-center w-12 h-12 rounded-xl hover:bg-slate-50 transition-colors cursor-default group" title="Arduino">
-                      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/arduino/arduino-original.svg" className="w-6 h-6 grayscale opacity-60 group-hover:grayscale-0 group-hover:opacity-100 transition-all duration-300" alt="Arduino" />
-                    </div>
-                    <div className="flex items-center justify-center w-12 h-12 rounded-xl hover:bg-slate-50 transition-colors cursor-default group" title="MySQL">
-                      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original.svg" className="w-6 h-6 grayscale opacity-60 group-hover:grayscale-0 group-hover:opacity-100 transition-all duration-300" alt="MySQL" />
-                    </div>
-                    <div className="flex items-center justify-center w-12 h-12 rounded-xl hover:bg-slate-50 transition-colors cursor-default group" title="Flask">
-                      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/flask/flask-original.svg" className="w-6 h-6 grayscale opacity-60 group-hover:grayscale-0 group-hover:opacity-100 transition-all duration-300" alt="Flask" />
-                    </div>
-                    <div className="flex items-center justify-center w-12 h-12 rounded-xl hover:bg-slate-50 transition-colors cursor-default group" title="Docker">
-                      <img loading="lazy" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/docker/docker-original.svg" className="w-6 h-6 grayscale opacity-60 group-hover:grayscale-0 group-hover:opacity-100 transition-all duration-300" alt="Docker" />
-                    </div>
-                  </div>
+                <div className="flex w-full justify-center lg:justify-start">
+                  <ul
+                    aria-label="Technologies and tools"
+                    className="flex w-fit max-w-full flex-wrap items-center justify-center lg:justify-start gap-1.5 sm:gap-2 rounded-2xl border border-zinc-200/80 bg-white/90 p-2 sm:p-2.5 shadow-[0_6px_24px_rgba(15,23,42,0.045)] backdrop-blur-sm"
+                  >
+                    {technologies.map(({ name, Icon }) => (
+                      <li key={name} className="group">
+                        <span
+                          title={name}
+                          className="flex h-10 w-10 sm:h-11 sm:w-11 items-center justify-center rounded-xl text-zinc-500 cursor-default transition-all duration-200 ease-out group-hover:-translate-y-0.5 group-hover:bg-zinc-100 group-hover:text-zinc-950 group-hover:shadow-sm motion-reduce:transform-none motion-reduce:transition-none"
+                        >
+                          <Icon size={22} alt={name} className="shrink-0" />
+                        </span>
+                      </li>
+                    ))}
+                  </ul>
                 </div>
 
               </div>
 
               {/*  Right: Visual Profile  */}
-              <div className="flex justify-center lg:justify-center relative order-1 lg:order-2">
+              <div className="flex justify-center lg:justify-center relative order-1 lg:order-2 mb-4 lg:mb-0">
 
                 {/* Highly Restrained Ambient Glow */}
                 <div className="absolute inset-0 flex items-center justify-center pointer-events-none">
-                  <div className="w-[120%] aspect-square bg-slate-200/30 rounded-full blur-[100px] opacity-60"></div>
+                  <div className="w-[115%] aspect-square bg-slate-200/35 rounded-full blur-[90px] opacity-60"></div>
                 </div>
 
                 {/* Clean Editorial Portrait Oval with Handwritten Annotations */}
-                <div className="relative">
+                <div className="relative flex items-center justify-center">
                   {/* Handwritten Sketchbook Callout */}
-                  <div className="absolute -top-6 -right-2 sm:-top-8 sm:-right-4 z-20 pointer-events-none hidden sm:block">
+                  <div className="absolute -top-5 -right-1 sm:-top-7 sm:-right-3 z-20 pointer-events-none hidden sm:block">
                     <HandwrittenNote
                       rotation={4}
                       color="blue"
@@ -841,12 +912,12 @@ export default async function Home() {
                     </HandwrittenNote>
                   </div>
 
-                  <div className="relative z-10 w-full max-w-[400px] sm:max-w-[500px] lg:max-w-[580px] xl:max-w-[660px] 2xl:max-w-[700px] aspect-square rounded-full overflow-hidden border-2 border-slate-200/60 shadow-2xl bg-white group cursor-pointer" id="profileThumb" data-src="icon.png">
-                    <img loading="lazy" src="icon.png" className="w-full h-full object-cover mix-blend-multiply scale-[1.02] group-hover:scale-[1.05] transition-transform duration-700 ease-out" alt="Erolla Rishvin Reddy Software Developer and IoT Engineer" />
+                  <div className="relative z-10 w-[260px] sm:w-[340px] lg:w-[400px] xl:w-[460px] 2xl:w-[500px] aspect-square rounded-full overflow-hidden border-2 border-slate-200/70 shadow-xl bg-white group cursor-pointer" id="profileThumb" data-src="/icon.png">
+                    <img loading="eager" decoding="async" src="/icon.png" className="w-full h-full object-cover mix-blend-multiply scale-[1.02] group-hover:scale-[1.05] transition-transform duration-700 ease-out" alt="Erolla Rishvin Reddy Software Developer and IoT Engineer" />
 
                     {/* Refined Hover Overlay */}
                     <div className="absolute inset-0 bg-slate-900/10 opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-center justify-center backdrop-blur-[2px]">
-                      <span className="flex items-center gap-2 px-4 py-2 bg-white/90 rounded-full text-slate-900 text-sm font-semibold shadow-2xl">
+                      <span className="flex items-center gap-2 px-4 py-2 bg-white/95 rounded-full text-slate-900 text-sm font-semibold shadow-md">
                         <svg className="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                           <path d="M15 12a3 3 0 11-6 0 3 3 0 016 0z" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" />
                           <path d="M2.458 12C3.732 7.943 7.523 5 12 5c4.478 0 8.268 2.943 9.542 7-1.274 4.057-5.064 7-9.542 7-4.477 0-8.268-2.943-9.542-7z" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" />
@@ -857,13 +928,13 @@ export default async function Home() {
                   </div>
 
                   {/* Subtle Engineering Sketch Doodle */}
-                  <div className="absolute -bottom-4 -left-2 sm:-bottom-5 sm:-left-3 z-20 pointer-events-none hidden sm:block opacity-75">
-                    <EngineeringDoodle type="circuit" className="w-12 h-12 text-indigo-500/80" />
+                  <div className="absolute -bottom-3 -left-2 sm:-bottom-4 sm:-left-3 z-20 pointer-events-none hidden sm:block opacity-75">
+                    <EngineeringDoodle type="circuit" className="w-11 h-11 text-indigo-500/80" />
                   </div>
 
                   {/* Authentic Personal Signature Stamp */}
-                  <div className="absolute -bottom-6 right-0 sm:-bottom-8 sm:-right-4 z-20 pointer-events-none flex flex-col items-end">
-                    <RishvinSignature className="w-32 sm:w-44 h-auto text-slate-800/85 hover:text-slate-900 -rotate-3 transition-colors drop-shadow-sm" />
+                  <div className="absolute -bottom-5 right-0 sm:-bottom-6 sm:-right-2 z-20 pointer-events-none flex flex-col items-end">
+                    <RishvinSignature className="w-28 sm:w-40 h-auto text-slate-800/90 -rotate-3 transition-colors drop-shadow-sm" />
                   </div>
                 </div>
               </div>

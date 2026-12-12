@@ -38,6 +38,9 @@ export function CodedIntro() {
       // Lock scroll while intro is playing
       document.body.style.overflow = "hidden";
     }
+    return () => {
+      document.body.style.overflow = "";
+    };
   }, []);
 
   // Sequence orchestration
@@ -45,8 +48,9 @@ export function CodedIntro() {
     if (!showIntro || !isClient || sessionStorage.getItem("introPlayed")) return;
 
     if (currentIndex < greetings.length) {
+      const isFirst = currentIndex === 0;
       const isLast = currentIndex === greetings.length - 1;
-      const duration = isLast ? 1100 : 200;
+      const duration = isLast ? 1250 : isFirst ? 600 : 420;
 
       const timer = setTimeout(() => {
         if (!isLast) {
@@ -96,12 +100,12 @@ export function CodedIntro() {
               {/* Soft ambient signature glow */}
               <div className="absolute -inset-6 bg-gradient-to-r from-amber-500/10 via-emerald-500/10 to-cyan-500/10 blur-2xl rounded-full pointer-events-none" />
 
-              {/* Vector signature handwritten reveal: pens smoothly across 1.7s */}
+              {/* Vector signature handwritten reveal: pens smoothly across 2.0s */}
               <motion.div
                 initial={{ clipPath: "inset(0 100% 0 0)" }}
                 animate={isClient ? { clipPath: "inset(0 0% 0 0)" } : {}}
                 transition={{
-                  duration: 1.7,
+                  duration: 2.0,
                   ease: [0.25, 0.1, 0.25, 1],
                   delay: 0.1,
                 }}
@@ -116,7 +120,7 @@ export function CodedIntro() {
               <motion.div
                 initial={{ opacity: 0, y: 4 }}
                 animate={isClient ? { opacity: 1, y: 0 } : {}}
-                transition={{ delay: 1.75, duration: 0.35, ease: "easeOut" }}
+                transition={{ delay: 2.05, duration: 0.4, ease: "easeOut" }}
                 className="flex items-center gap-2 mt-2 text-[10px] sm:text-xs font-mono uppercase tracking-[0.28em] text-slate-400/80"
               >
                 <span className="w-5 h-[1px] bg-slate-700" />
@@ -131,11 +135,11 @@ export function CodedIntro() {
                 {isClient && (
                   <motion.h1
                     key={currentIndex}
-                    initial={{ opacity: 0, y: 10, filter: "blur(4px)" }}
+                    initial={{ opacity: 0, y: 8, filter: "blur(4px)" }}
                     animate={{ opacity: 1, y: 0, filter: "blur(0px)" }}
-                    exit={{ opacity: 0, y: -10, filter: "blur(4px)" }}
-                    transition={{ duration: 0.16, ease: "easeInOut" }}
-                    className="text-3xl sm:text-4xl md:text-5xl font-medium text-white tracking-tight flex items-center justify-center"
+                    exit={{ opacity: 0, y: -8, filter: "blur(4px)" }}
+                    transition={{ duration: 0.18, ease: [0.22, 1, 0.36, 1] }}
+                    className="text-3xl sm:text-4xl md:text-5xl font-medium text-white tracking-tight flex items-center justify-center whitespace-nowrap"
                     style={{
                       fontFamily: greetings[currentIndex].lang === 'ar' ? 'Arial, sans-serif' : 'inherit'
                     }}
