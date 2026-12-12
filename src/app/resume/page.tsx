@@ -58,6 +58,22 @@ export const metadata: Metadata = {
     "Software Engineering Fresher India",
     "Pre-final Year B.Tech CSE Resume",
     "Woxsen University Top Alumni",
+    "Datalake Techsol Pvt. Ltd.",
+    "Technology Solutions and Innovation",
+    "Cyber Nexus Club Woxsen University",
+    "Technical Lead Cyber Nexus Club",
+    "Contra Freelance Web Developer",
+    "Truelancer.com",
+    "Truelancer Freelance Full-Stack Software Developer",
+    "SaaS Solutions",
+    "Local-LLM Workflows",
+    "Pegasystems National Internship Program 2026",
+    "SmartBridge",
+    "PEGA-SW-NIP-2026-586",
+    "Agentic AI",
+    "Case Management",
+    "Internship Studio",
+    "iStudio",
     "Research Assistant AI Lab",
     "Academic Recommendations Tech",
     "High Performing Engineering Student",
@@ -253,8 +269,46 @@ export default function Resume() {
                     "@type": "Organization",
                     "name": "Pegasystems"
                   }
+                },
+                {
+                  "@type": "EmployeeRole",
+                  "roleName": "Freelance Web Developer",
+                  "startDate": "2026-10",
+                  "description": "Full-stack web development, SaaS applications, REST APIs, and secure application architecture.",
+                  "worksFor": {
+                    "@type": "Organization",
+                    "name": "Contra",
+                    "url": "https://contra.com/rishvin_reddy_q9b3351r"
+                  }
+                },
+                {
+                  "@type": "EmployeeRole",
+                  "roleName": "Freelance Full-Stack Software Developer",
+                  "startDate": "2026-10",
+                  "description": "Building practical, maintainable, and secure web applications, SaaS platforms, and business dashboards.",
+                  "worksFor": {
+                    "@type": "Organization",
+                    "name": "Truelancer.com",
+                    "url": "https://www.truelancer.com/freelancer/rishvinreddy"
+                  }
+                },
+                {
+                  "@type": "EmployeeRole",
+                  "roleName": "Website Design and Development Intern",
+                  "startDate": "2026-05",
+                  "endDate": "2026-06",
+                  "description": "Completed project-based Website Design and Development Internship and training.",
+                  "worksFor": {
+                    "@type": "Organization",
+                    "name": "Internship Studio"
+                  }
                 }
               ],
+              "memberOf": {
+                "@type": "Organization",
+                "name": "Cyber Nexus Club, Woxsen University",
+                "description": "Technical Lead (Dec 2026 – Present)"
+              },
               "alumniOf": {
                 "@type": "CollegeOrUniversity",
                 "name": "Woxsen University",

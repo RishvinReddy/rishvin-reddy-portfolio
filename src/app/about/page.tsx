@@ -27,7 +27,11 @@ export const metadata: Metadata = {
     "Smart Irrigation", "Biometric Voting System", "Decentralized Systems",
     "Next.js Developer", "TypeScript Expert", "Node.js Developer", "Python Developer",
     "Embedded Systems Developer", "Arduino", "ESP32", "Web3 Developer", "Solidity",
-    "Full Stack Engineering", "Engineering Leadership", "Student Founder India"
+    "Full Stack Engineering", "Engineering Leadership", "Student Founder India",
+    "Data Lake Solutions", "Datalake Techsol Pvt. Ltd.", "Cyber Nexus Club Woxsen University",
+    "Technical Lead Cyber Nexus Club", "Contra Freelance Web Developer", "Truelancer.com",
+    "Truelancer Freelance Full-Stack Software Developer", "Internship Studio", "SmartBridge",
+    "Agentic AI", "SaaS Solutions", "Local-LLM Workflows"
   ],
   authors: [{ name: "Erolla Rishvin Reddy", url: "https://rishvinreddy.vercel.app" }],
   creator: "Erolla Rishvin Reddy",

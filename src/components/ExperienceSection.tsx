@@ -31,6 +31,11 @@ const getThemeClasses = (theme: string) => {
       gradient: 'from-indigo-500 to-violet-500', border: 'border-indigo-200',
       lightGradient: 'from-indigo-50 to-white'
     };
+    case 'teal': return {
+      text: 'text-teal-600', bg: 'bg-teal-50', bgIcon: 'bg-teal-100', 
+      gradient: 'from-teal-500 to-emerald-400', border: 'border-teal-200',
+      lightGradient: 'from-teal-50 to-white'
+    };
     default: return {
       text: 'text-slate-600', bg: 'bg-slate-50', bgIcon: 'bg-slate-100', 
       gradient: 'from-slate-500 to-slate-400', border: 'border-slate-200',
@@ -68,6 +73,36 @@ const getExperienceAnnotation = (company: string) => {
       noteColor: 'purple' as const,
       rotation: -3,
       badge: 'Founder Initiative',
+    };
+  }
+  if (company.includes('Cyber Nexus')) {
+    return {
+      doodle: 'shield' as const,
+      doodleColor: 'text-blue-500/25 group-hover:text-blue-500/50',
+      note: 'Campus Tech Leadership',
+      noteColor: 'blue' as const,
+      rotation: 2,
+      badge: 'Technical Lead',
+    };
+  }
+  if (company.includes('Contra')) {
+    return {
+      doodle: 'code-brackets' as const,
+      doodleColor: 'text-violet-500/25 group-hover:text-violet-500/50',
+      note: 'Independent SaaS & Web',
+      noteColor: 'purple' as const,
+      rotation: -2,
+      badge: 'Freelance Systems',
+    };
+  }
+  if (company.includes('Truelancer')) {
+    return {
+      doodle: 'terminal' as const,
+      doodleColor: 'text-emerald-500/25 group-hover:text-emerald-500/50',
+      note: 'Full-Stack Client Delivery',
+      noteColor: 'emerald' as const,
+      rotation: 1,
+      badge: 'Freelance Platform',
     };
   }
   if (company.includes('Pegasystems')) {
@@ -144,7 +179,7 @@ export default function ExperienceSection() {
               <div className="h-px w-24 bg-gradient-to-r from-slate-200 to-transparent mx-auto lg:mx-0 mb-6" />
               
               <p className="text-base sm:text-lg leading-relaxed text-slate-500 font-medium max-w-md">
-                My journey in engineering is driven by curiosity, problem-solving, and a passion for building real-world technology that makes an impact.
+                A timeline of engineering experience, cybersecurity research, independent product development, freelance projects, and technical leadership.
               </p>
             </div>
 
@@ -325,6 +360,24 @@ export default function ExperienceSection() {
 
                     {/* Skills Pills */}
                     <div className="mt-auto pt-6 border-t border-slate-100">
+                      {exp.links && exp.links.length > 0 && (
+                        <div className="flex flex-wrap gap-2 mb-4">
+                          {exp.links.map((link, idx) => (
+                            <a
+                              key={idx}
+                              href={link.url}
+                              target="_blank"
+                              rel="noopener noreferrer"
+                              className={`inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-[11px] font-bold border ${theme.border} ${theme.text} bg-white hover:opacity-80 transition-opacity`}
+                            >
+                              <span>{link.label}</span>
+                              <svg className="w-3 h-3" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth="2.5">
+                                <path strokeLinecap="round" strokeLinejoin="round" d="M13.5 6H5.25A2.25 2.25 0 003 8.25v10.5A2.25 2.25 0 005.25 21h10.5A2.25 2.25 0 0018 18.75V10.5m-10.5 6L21 3m0 0h-5.25M21 3v5.25" />
+                              </svg>
+                            </a>
+                          ))}
+                        </div>
+                      )}
                       {exp.skills && exp.skills.length > 0 && (
                         <div>
                           <div className="flex items-center gap-1.5 mb-2.5">
@@ -363,7 +416,7 @@ export default function ExperienceSection() {
                 <span className="w-1.5 h-1.5 rounded-full bg-emerald-500 animate-pulse"></span>
               </div>
               <p className="text-xs text-slate-500 font-mono mt-0.5">
-                5 Professional Roles · Cybersecurity, IoT, Blockchain &amp; Cloud Systems
+                8 Experience Entries · Software Engineering, Cybersecurity, Freelance Development &amp; Technical Leadership.
               </p>
             </div>
           </div>

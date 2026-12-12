@@ -111,7 +111,27 @@ export const metadata: Metadata = {
     "Rishvin Reddy Blog",
     "Rishvin Reddy Personal Website",
     "Rishvin Reddy Official Website",
-    "Learn about Rishvin Reddy"
+    "Learn about Rishvin Reddy",
+    "Datalake Techsol Pvt. Ltd.",
+    "Technology Intern – Cyber Security",
+    "Technology Solutions and Innovation",
+    "Cyber Nexus Club",
+    "Cyber Nexus Club Woxsen University",
+    "Technical Lead Cyber Nexus Club",
+    "Contra Freelance Web Developer",
+    "Contra Portfolio Rishvin Reddy",
+    "Truelancer.com",
+    "Truelancer Freelance Full-Stack Software Developer",
+    "SaaS Solutions",
+    "Business Dashboards",
+    "Local-LLM Workflows",
+    "Pegasystems National Internship Program 2026",
+    "SmartBridge Pegasystems",
+    "PEGA-SW-NIP-2026-586",
+    "Agentic AI",
+    "Case Management",
+    "Internship Studio",
+    "iStudio Certificate of Training"
   ],
   openGraph: {
     title: "Erolla Rishvin Reddy | Software Engineer & Founder of Rishvin Labs",
@@ -326,14 +346,40 @@ export default async function Home() {
                 "https://www.linkedin.com/in/rishvin-reddy/",
                 "https://hackindia.org/profile/rishvin_reddy",
                 "https://www.wemakedevs.org/rishvinreddy",
-                "https://youtube.com/@rishvinreddy"
+                "https://youtube.com/@rishvinreddy",
+                "https://rishvin-labs.vercel.app/",
+                "https://contra.com/rishvin_reddy_q9b3351r",
+                "https://www.truelancer.com/freelancer/rishvinreddy"
               ],
               "jobTitle": "Software Engineer, Cybersecurity Analyst, IoT Developer",
               "worksFor": [
                 {
                   "@type": "Organization",
+                  "name": "Data Lake Solutions",
+                  "description": "Technology Intern – Cyber Security"
+                },
+                {
+                  "@type": "Organization",
                   "name": "Rishvin Labs",
+                  "url": "https://rishvin-labs.vercel.app/",
                   "description": "Founder & Software Engineer"
+                },
+                {
+                  "@type": "Organization",
+                  "name": "Fiverr",
+                  "description": "Freelance Full-Stack Developer"
+                },
+                {
+                  "@type": "Organization",
+                  "name": "Contra",
+                  "url": "https://contra.com/rishvin_reddy_q9b3351r",
+                  "description": "Freelance Web Developer"
+                },
+                {
+                  "@type": "Organization",
+                  "name": "Truelancer.com",
+                  "url": "https://www.truelancer.com/freelancer/rishvinreddy",
+                  "description": "Freelance Full-Stack Software Developer"
                 },
                 {
                   "@type": "Organization",
@@ -342,10 +388,15 @@ export default async function Home() {
                 },
                 {
                   "@type": "Organization",
-                  "name": "Fiverr",
-                  "description": "Freelance Full-Stack Developer"
+                  "name": "Internship Studio",
+                  "description": "Website Design and Development Intern"
                 }
               ],
+              "memberOf": {
+                "@type": "Organization",
+                "name": "Cyber Nexus Club, Woxsen University",
+                "description": "Technical Lead"
+              },
               "alumniOf": {
                 "@type": "CollegeOrUniversity",
                 "name": "Woxsen University",
