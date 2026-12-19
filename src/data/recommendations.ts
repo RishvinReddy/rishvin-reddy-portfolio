@@ -25,6 +25,38 @@ export const LINKEDIN_RECOMMENDATIONS_SOURCE_URL =
 
 export const RECOMMENDATIONS: Recommendation[] = [
   {
+    id: 'malli',
+    name: 'Dr Malli Rajeswara Rao',
+    initials: 'MR',
+    avatarUrl: '/images/recommendations/malli-rajeswara-rao.png',
+    title: 'Assistant Professor, Woxsen University',
+    shortTitle: 'Assistant Professor · Woxsen University',
+    relationship: 'Mentor',
+    date: 'December 18, 2026',
+    dateShort: 'Dec 18, 2026',
+    excerpt:
+      'I have had the opportunity to mentor Rishvin Reddy at Woxsen University and have found him to be a motivated, curious, and technically driven Computer Science and Engineering student. Rishvin demonstrates a keen interest in Internet of Things (IoT), Cybersecurity, Blockchain Technology, and Software Engineering.',
+    fullText:
+      'I have had the opportunity to mentor Rishvin Reddy at Woxsen University and have found him to be a motivated, curious, and technically driven Computer Science and Engineering student.\n\nRishvin demonstrates a keen interest in Internet of Things (IoT), Cybersecurity, Blockchain Technology, and Software Engineering. He approaches technical challenges with an analytical mindset and shows enthusiasm for translating theoretical concepts into practical, real-world solutions.\n\nI appreciate his initiative, problem-solving abilities, willingness to explore emerging technologies, and commitment to continuous learning. His practical engineering approach and receptiveness to guidance make him a promising young professional. I am pleased to recommend him and wish him continued success in his academic and professional journey.',
+    linkedinUrl: 'https://www.linkedin.com/in/dr-malli-rajeswara-rao-a5063962/',
+  },
+  {
+    id: 'karthick',
+    name: 'Dr.N.KARTHICK., Ph.D',
+    initials: 'NK',
+    avatarUrl: '/images/recommendations/n-karthick.jpg',
+    title: 'HEAD OF CORPORATE ALIGNMENT (SOT) - Woxsen University',
+    shortTitle: 'Head of Corporate Alignment (SOT) · Woxsen University',
+    relationship: 'Mentor',
+    date: 'December 18, 2026',
+    dateShort: 'Dec 18, 2026',
+    excerpt:
+      'I have had the opportunity to teach and mentor Rishvin Reddy at Woxsen University. He is a dedicated and ambitious Computer Science and Engineering student with a strong interest in Software Engineering, Cybersecurity, Digital Forensics, Blockchain Technology, and the Internet of Things (IoT).',
+    fullText:
+      'I have had the opportunity to teach and mentor Rishvin Reddy at Woxsen University. He is a dedicated and ambitious Computer Science and Engineering student with a strong interest in Software Engineering, Cybersecurity, Digital Forensics, Blockchain Technology, and the Internet of Things (IoT).\n\nRishvin demonstrates strong analytical and problem-solving abilities, technical curiosity, and a practical approach to engineering challenges. His initiative to apply theoretical knowledge to real-world projects, commitment to continuous learning, and willingness to take on new challenges distinguish him as a promising emerging technology professional.\n\nI appreciate his enthusiasm, receptiveness to guidance, and dedication to technical growth. I am confident that he will make valuable contributions to future engineering and technology initiatives. I wish him continued success in his academic and professional journey.',
+    linkedinUrl: 'https://www.linkedin.com/in/dr-n-karthick-ph-d-b489a739/',
+  },
+  {
     id: 'sachith',
     name: 'Sachith Reddy Yerolla',
     initials: 'SY',

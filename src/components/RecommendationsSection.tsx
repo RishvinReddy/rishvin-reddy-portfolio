@@ -29,6 +29,28 @@ interface RecommendationMeta {
 }
 
 const ENRICHED_REC_DATA: Record<string, RecommendationMeta> = {
+  malli: {
+    highlight: "Motivated, curious, and technically driven, with a practical approach to engineering challenges.",
+    category: 'academic',
+    institution: "Woxsen University · School of Technology",
+    location: "Hyderabad, India",
+    skills: ["Internet of Things", "Cybersecurity", "Blockchain Technology", "Software Engineering", "Problem Solving", "Continuous Learning"],
+    roleBadge: "Assistant Professor · Woxsen",
+    accentColor: "#0284c7",
+    badgeClass: "bg-sky-50 text-sky-700 border-sky-200",
+    avatarBg: "linear-gradient(135deg, #075985 0%, #0284c7 100%)",
+  },
+  karthick: {
+    highlight: "Strong analytical abilities, technical curiosity, and a practical approach to engineering challenges.",
+    category: 'academic',
+    institution: "Woxsen University · School of Technology",
+    location: "Hyderabad, India",
+    skills: ["Software Engineering", "Cybersecurity", "Digital Forensics", "Blockchain", "Internet of Things", "Analytical Problem Solving", "Technical Growth"],
+    roleBadge: "Head of Corporate Alignment · Woxsen",
+    accentColor: "#0d9488",
+    badgeClass: "bg-teal-50 text-teal-700 border-teal-200",
+    avatarBg: "linear-gradient(135deg, #115e59 0%, #0d9488 100%)",
+  },
   sachith: {
     highlight: "Curious, committed to learning, and proactive in developing practical skills.",
     category: 'enterprise',
@@ -806,6 +828,15 @@ export default function RecommendationsSection() {
   const openModal = useCallback((rec: Recommendation) => setActiveRec(rec), []);
   const closeModal = useCallback(() => setActiveRec(null), []);
 
+  const enterpriseCount = useMemo(
+    () => RECOMMENDATIONS.filter((r) => ENRICHED_REC_DATA[r.id]?.category === 'enterprise').length,
+    []
+  );
+  const academicCount = useMemo(
+    () => RECOMMENDATIONS.filter((r) => ENRICHED_REC_DATA[r.id]?.category === 'academic').length,
+    []
+  );
+
   const filteredRecs = useMemo(() => {
     return RECOMMENDATIONS.filter((r) => {
       const meta = ENRICHED_REC_DATA[r.id];
@@ -884,7 +915,7 @@ export default function RecommendationsSection() {
             {/* 4-Pillar Credibility Strip */}
             <div className="grid grid-cols-2 sm:grid-cols-4 gap-3 w-full max-w-3xl mt-7">
               <div className="p-3.5 bg-slate-50/90 rounded-2xl border border-slate-200/80 text-center shadow-xs hover:border-slate-300 transition-colors">
-                <div className="text-base sm:text-lg font-black text-slate-900">2 Professors</div>
+                <div className="text-base sm:text-lg font-black text-slate-900">4 Professors</div>
                 <div className="text-[10px] font-mono font-bold uppercase text-slate-500">Woxsen &amp; VIT-AP</div>
               </div>
               <div className="p-3.5 bg-slate-50/90 rounded-2xl border border-slate-200/80 text-center shadow-xs hover:border-slate-300 transition-colors">
@@ -929,7 +960,7 @@ export default function RecommendationsSection() {
                       : 'text-slate-600 hover:text-slate-900'
                   }`}
                 >
-                  Enterprise Mentor (1)
+                  Enterprise Mentor ({enterpriseCount})
                 </button>
                 <button
                   onClick={() => {
@@ -942,7 +973,7 @@ export default function RecommendationsSection() {
                       : 'text-slate-600 hover:text-slate-900'
                   }`}
                 >
-                  Academic Faculty (3)
+                  Academic Faculty ({academicCount})
                 </button>
               </div>
 

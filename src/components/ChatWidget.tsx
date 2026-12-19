@@ -346,7 +346,7 @@ export function ChatWidget() {
       case 'patent':
         return `${data.patent.title}. Granted Indian Patent number ${data.patent.number}. ${data.patent.description}`;
       case 'recommendations':
-        return `Rishvin has 4 verified LinkedIn recommendations. ${data.recommendations.map((r) => `${r.name} said: ${r.excerpt}`).join('. ')}`;
+        return `Rishvin has ${data.recommendations.length} verified LinkedIn recommendations. ${data.recommendations.map((r) => `${r.name} said: ${r.excerpt}`).join('. ')}`;
       case 'recruiter':
         return `Recruiter summary for ${data.recruiter.candidate}. Role: ${data.recruiter.role}. Status: ${data.recruiter.availability}. Top highlights include: ${data.recruiter.topHighlights.join('. ')}`;
       case 'project':

@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import { Caveat, Instrument_Serif } from "next/font/google";
 import "./globals.css";
 import { LayoutWrapper } from "@/components/LayoutWrapper";
+import { CustomCursor } from "@/components/ui/custom-cursor";
 import { SpeedInsights } from "@vercel/speed-insights/next";
 import { Analytics } from "@vercel/analytics/react";
 
@@ -60,9 +61,10 @@ export default function RootLayout({
         <script
           type="application/ld+json"
           dangerouslySetInnerHTML={{
-            __html: JSON.stringify([
+            __html: JSON.stringify({
+              "@context": "https://schema.org",
+              "@graph": [
               {
-                "@context": "https://schema.org",
                 "@type": "Person",
                 "@id": "https://rishvinreddy.vercel.app/#person",
                 "name": "Erolla Rishvin Reddy",
@@ -120,10 +122,12 @@ export default function RootLayout({
                   "query-input": "required name=search_term_string"
                 }
               }
-            ])
+            ]
+            })
           }}
         />
         <LayoutWrapper>{children}</LayoutWrapper>
+        <CustomCursor />
         <SpeedInsights />
         <Analytics />
       </body>

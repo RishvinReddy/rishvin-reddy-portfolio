@@ -165,7 +165,10 @@ export const metadata: Metadata = {
     "Agentic AI",
     "Case Management",
     "Internship Studio",
-    "iStudio Certificate of Training"
+    "iStudio Certificate of Training",
+    "Dr Malli Rajeswara Rao",
+    "Dr. N. Karthick",
+    "Dr.N.KARTHICK., Ph.D"
   ],
   openGraph: {
     title: "Erolla Rishvin Reddy | Software Engineer & Founder of Rishvin Labs",
@@ -367,9 +370,10 @@ export default async function Home() {
       <script
         type="application/ld+json"
         dangerouslySetInnerHTML={{
-          __html: JSON.stringify([
+          __html: JSON.stringify({
+            "@context": "https://schema.org",
+            "@graph": [
             {
-              "@context": "https://schema.org",
               "@type": "Person",
               "@id": "https://rishvinreddy.vercel.app/#person",
               "name": "Erolla Rishvin Reddy",
@@ -477,6 +481,26 @@ export default async function Home() {
                     "jobTitle": "Associate Vice President (AVP), Woxsen University"
                   },
                   "reviewBody": "Rishvin consistently brings innovative and practical ideas to the table, showing a deep commitment to excellence in every task he undertakes. His leadership qualities and problem-solving mindset make him stand out, and I am confident he will achieve remarkable success in his future endeavors."
+                },
+                {
+                  "@type": "Review",
+                  "author": {
+                    "@type": "Person",
+                    "name": "Dr Malli Rajeswara Rao",
+                    "jobTitle": "Assistant Professor, Woxsen University"
+                  },
+                  "datePublished": "2026-12-18",
+                  "reviewBody": "I have had the opportunity to mentor Rishvin Reddy at Woxsen University and have found him to be a motivated, curious, and technically driven Computer Science and Engineering student. Rishvin demonstrates a keen interest in Internet of Things (IoT), Cybersecurity, Blockchain Technology, and Software Engineering. He approaches technical challenges with an analytical mindset and shows enthusiasm for translating theoretical concepts into practical, real-world solutions. I appreciate his initiative, problem-solving abilities, willingness to explore emerging technologies, and commitment to continuous learning. His practical engineering approach and receptiveness to guidance make him a promising young professional. I am pleased to recommend him and wish him continued success in his academic and professional journey."
+                },
+                {
+                  "@type": "Review",
+                  "author": {
+                    "@type": "Person",
+                    "name": "Dr.N.KARTHICK., Ph.D",
+                    "jobTitle": "Head of Corporate Alignment (SOT), Woxsen University"
+                  },
+                  "datePublished": "2026-12-18",
+                  "reviewBody": "I have had the opportunity to teach and mentor Rishvin Reddy at Woxsen University. He is a dedicated and ambitious Computer Science and Engineering student with a strong interest in Software Engineering, Cybersecurity, Digital Forensics, Blockchain Technology, and the Internet of Things (IoT). Rishvin demonstrates strong analytical and problem-solving abilities, technical curiosity, and a practical approach to engineering challenges. His initiative to apply theoretical knowledge to real-world projects, commitment to continuous learning, and willingness to take on new challenges distinguish him as a promising emerging technology professional. I appreciate his enthusiasm, receptiveness to guidance, and dedication to technical growth. I am confident that he will make valuable contributions to future engineering and technology initiatives. I wish him continued success in his academic and professional journey."
                 }
               ]
             },
@@ -491,7 +515,8 @@ export default async function Home() {
               },
               "inLanguage": "en-US"
             }
-          ])
+          ]
+          })
         }}
       />
       <ProfileModalController />

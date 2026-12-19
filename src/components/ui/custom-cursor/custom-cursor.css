@@ -1,0 +1,114 @@
+/* TechDefence-style targeting reticle cursor with dynamic element-locking hover frame */
+
+html.custom-cursor-active,
+html.custom-cursor-active * {
+  cursor: none !important;
+}
+
+.td-cursor-layer {
+  position: fixed;
+  top: 0;
+  left: 0;
+  pointer-events: none;
+  will-change: transform, width, height, opacity;
+  opacity: 0;
+}
+
+.td-cursor-layer[data-visible="true"] {
+  opacity: 1;
+}
+
+.td-cursor-layer--brackets {
+  z-index: 2147483646;
+  width: 24px;
+  height: 24px;
+  mix-blend-mode: difference;
+  transition: opacity 120ms ease-out;
+}
+
+.td-cursor-layer--brackets[data-locked="true"],
+.td-cursor-layer--brackets[data-contracting="true"] {
+  transition:
+    transform 220ms cubic-bezier(0.22, 1, 0.36, 1),
+    width 220ms cubic-bezier(0.22, 1, 0.36, 1),
+    height 220ms cubic-bezier(0.22, 1, 0.36, 1),
+    opacity 120ms ease-out;
+}
+
+.td-cursor-layer--dot {
+  z-index: 2147483647;
+  width: 12px;
+  height: 12px;
+  transition: opacity 120ms ease-out;
+}
+
+.td-cursor-dot {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  width: 7px;
+  height: 7px;
+  border-radius: 9999px;
+  background-color: #ff2a2a;
+  box-shadow: 0 0 8px rgba(255, 42, 42, 0.75);
+  transform: translate(-50%, -50%) scale(1);
+  transition:
+    opacity 180ms ease-out,
+    transform 180ms ease-out;
+}
+
+.td-cursor-layer--dot[data-locked="true"] .td-cursor-dot {
+  opacity: 0.45;
+  transform: translate(-50%, -50%) scale(0.8);
+}
+
+.td-cursor-corner {
+  position: absolute;
+  width: 6px;
+  height: 6px;
+  border-color: #ffffff;
+  border-style: solid;
+  border-width: 0;
+  transition:
+    width 200ms cubic-bezier(0.22, 1, 0.36, 1),
+    height 200ms cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.td-cursor-layer--brackets[data-locked="true"] .td-cursor-corner {
+  width: 10px;
+  height: 10px;
+}
+
+.td-cursor-corner--tl {
+  top: 0;
+  left: 0;
+  border-top-width: 1.5px;
+  border-left-width: 1.5px;
+}
+
+.td-cursor-corner--tr {
+  top: 0;
+  right: 0;
+  border-top-width: 1.5px;
+  border-right-width: 1.5px;
+}
+
+.td-cursor-corner--bl {
+  bottom: 0;
+  left: 0;
+  border-bottom-width: 1.5px;
+  border-left-width: 1.5px;
+}
+
+.td-cursor-corner--br {
+  bottom: 0;
+  right: 0;
+  border-bottom-width: 1.5px;
+  border-right-width: 1.5px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .td-cursor-layer {
+    display: none !important;
+  }
+}
