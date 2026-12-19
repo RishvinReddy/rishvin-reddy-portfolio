@@ -4,6 +4,7 @@ import { skillsKnowledge, SkillCategory } from '../knowledge/skills';
 import { educationKnowledge, certificationsKnowledge, profileKnowledge, patentKnowledge, researchInterestsKnowledge, achievementsKnowledge, professionalInterestsKnowledge } from '../knowledge/resume';
 import { faqKnowledge, FAQ } from '../knowledge/faq';
 import { RECOMMENDATIONS, Recommendation } from '@/data/recommendations';
+import { EXPERIENCE } from '@/data/experience';
 
 const projectFuse = new Fuse(projectsKnowledge, {
   keys: ['name', 'shortDescription', 'description', 'stack', 'features.name', 'features.description', 'technologies.name'],
@@ -111,6 +112,12 @@ export function getRecruiterSummary(): RecruiterSummary {
     topHighlights: [
       "Granted Indian Design Patent No. 470097-001 (IoT Connectivity Device, Class 14-02)",
       "Founder of Rishvin Labs & creator of 8+ full-stack and systems architectures",
+      (() => {
+        const cyberNexus = EXPERIENCE.find((e) => e.company.includes("Cyber Nexus"));
+        return cyberNexus
+          ? `${cyberNexus.role} at ${cyberNexus.company} (${cyberNexus.duration}) — ${cyberNexus.domains?.map((d) => d.name).join(", ")} (${cyberNexus.organizationUrl})`
+          : "Technical Lead at Cyber Nexus Club, Woxsen University";
+      })(),
       "Published IEEE research author & Certified Pega System Architect",
       `${RECOMMENDATIONS.length} verified tech lead & professor recommendations on LinkedIn`
     ],

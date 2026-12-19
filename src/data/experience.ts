@@ -3,14 +3,49 @@ export interface ExperienceLink {
   url: string;
 }
 
+export interface ExperienceDomain {
+  code: string;
+  name: string;
+  description: string;
+  focusAreas: string[];
+}
+
+export interface ExperienceActivity {
+  title: string;
+  description: string;
+}
+
+export interface ExperienceLearningEcosystem {
+  title: string;
+  url: string;
+  description: string;
+  topics: string[];
+}
+
+export interface ExperienceLeadershipResponsibility {
+  area: string;
+  summary: string;
+}
+
 export interface Experience {
   company: string;
+  organizationUrl?: string;
   role: string;
   location: string;
   type: string;
   duration: string;
   description: string;
   bullets?: string[];
+  roleOverview?: string[];
+  aboutOrganization?: {
+    title: string;
+    url: string;
+    paragraphs: string[];
+  };
+  domains?: ExperienceDomain[];
+  activities?: ExperienceActivity[];
+  learningEcosystem?: ExperienceLearningEcosystem;
+  leadershipResponsibilities?: ExperienceLeadershipResponsibility[];
   skills?: string[];
   links?: ExperienceLink[];
   theme: string;
@@ -83,6 +118,7 @@ export const EXPERIENCE: Experience[] = [
   },
   {
     company: "Cyber Nexus Club, Woxsen University",
+    organizationUrl: "https://cybernexuswoxsen.vercel.app/",
     role: "TECHNICAL LEAD",
     location: "Woxsen University · On-site",
     type: "Student Organization · Leadership",
@@ -93,6 +129,145 @@ export const EXPERIENCE: Experience[] = [
       "Contributing to the club's technical direction, coordinating technology-focused initiatives, and supporting hands-on learning, technical activities, and collaborative projects.",
       "Working alongside the executive committee to strengthen the club's technical community and promote practical exposure to cybersecurity and emerging technologies.",
     ],
+    roleOverview: [
+      "At the intersection of technical leadership, cybersecurity education, and engineering collaboration, the role involves contributing to the technical direction of Cyber Nexus and supporting initiatives that translate technical knowledge into practical learning experiences.",
+      "Working alongside the club's executive committee, the focus is on strengthening technical engagement, encouraging responsible experimentation, facilitating collaborative engineering activities, and supporting a student-led environment for exploring emerging technologies.",
+    ],
+    aboutOrganization: {
+      title: "About Cyber Nexus",
+      url: "https://cybernexuswoxsen.vercel.app/",
+      paragraphs: [
+        "Cyber Nexus is a student-led technical community at Woxsen University focused on understanding, securing, and advancing modern technology through hands-on learning, technical research, responsible experimentation, and collaborative engineering.",
+        "The community brings together students interested in cybersecurity, blockchain technology, Internet of Things, software engineering, and emerging digital systems. Its approach connects foundational technical knowledge with practical experimentation, structured learning, engineering projects, and competitive challenges.",
+        "Through technical workshops, collaborative laboratories, Capture The Flag (CTF) activities, applied research, security awareness initiatives, and community engagement, Cyber Nexus encourages students to develop practical technical capabilities and responsible engineering practices.",
+      ],
+    },
+    domains: [
+      {
+        code: "01",
+        name: "Cybersecurity",
+        description:
+          "Security fundamentals, defensive engineering, network and system security, web and application security, Capture The Flag problem solving, digital forensics foundations, and responsible security awareness.",
+        focusAreas: [
+          "Network & System Security",
+          "Web & Application Security",
+          "CTF Foundations & Forensics",
+          "Security Awareness",
+        ],
+      },
+      {
+        code: "02",
+        name: "Blockchain",
+        description:
+          "Distributed ledger technologies, cryptographic integrity, smart-contract architecture, and decentralized system security.",
+        focusAreas: [
+          "Cryptographic Primitives",
+          "Smart Contract Auditing",
+          "Decentralized Systems",
+          "Protocol Analysis",
+        ],
+      },
+      {
+        code: "03",
+        name: "Internet of Things (IoT)",
+        description:
+          "Connected embedded systems, hardware-software integration, telemetry protocols, edge devices, and IoT security.",
+        focusAreas: [
+          "Embedded Prototyping",
+          "Sensor & Edge Networks",
+          "Hardware Security Basics",
+          "Firmware Analysis",
+        ],
+      },
+      {
+        code: "04",
+        name: "Research & Engineering",
+        description:
+          "Applied technical experimentation, engineering laboratories, collaborative development, open-source tooling, and structured technical documentation.",
+        focusAreas: [
+          "Applied Security Tooling",
+          "Technical Documentation",
+          "Peer-Led Workshops",
+          "Experimental Labs",
+        ],
+      },
+    ],
+    activities: [
+      {
+        title: "Workshops & Technical Sessions",
+        description:
+          "Structured hands-on learning across Linux, networking, web security, defensive tooling, and other engineering disciplines.",
+      },
+      {
+        title: "CTF Competitions",
+        description:
+          "Collaborative cybersecurity challenges, practical problem-solving, security exercises, and competitive learning.",
+      },
+      {
+        title: "Security Awareness",
+        description:
+          "Campus-oriented security education, digital hygiene, threat awareness, and responsible security practices.",
+      },
+      {
+        title: "Applied Research",
+        description:
+          "Exploration of security vulnerabilities, communication protocols, emerging technology, and technical research questions.",
+      },
+      {
+        title: "Collaborative Projects",
+        description:
+          "Team-based engineering prototypes, practical tools, open-source contributions, and applied software development.",
+      },
+      {
+        title: "Community Events",
+        description:
+          "Technical discussions, knowledge-sharing sessions, guest interactions, and cross-disciplinary collaboration.",
+      },
+    ],
+    learningEcosystem: {
+      title: "Learning Academy & Technical Knowledge Development",
+      url: "https://cybernexuswoxsen.vercel.app/learn",
+      description:
+        "The official Cyber Nexus platform provides a structured learning environment with learning paths, difficulty levels, technical modules, lessons, and progress tracking.",
+      topics: [
+        "Cyber Foundations",
+        "Operating Systems",
+        "Programming",
+        "Networking",
+        "Web Security",
+        "Cryptography",
+        "Digital Forensics",
+        "Reverse Engineering",
+        "Binary Exploitation",
+        "Malware Analysis",
+      ],
+    },
+    leadershipResponsibilities: [
+      {
+        area: "Technical Direction",
+        summary: "Supporting the technical direction and engineering focus of the club.",
+      },
+      {
+        area: "Technical Initiatives",
+        summary: "Contributing to the planning and coordination of technology-focused initiatives.",
+      },
+      {
+        area: "Technical Learning",
+        summary: "Supporting hands-on learning and practical technical engagement.",
+      },
+      {
+        area: "Engineering Collaboration",
+        summary: "Encouraging collaborative engineering, experimentation, and technical project development.",
+      },
+      {
+        area: "Cybersecurity Engagement",
+        summary: "Supporting exposure to defensive cybersecurity practices, security awareness, and CTF-oriented learning.",
+      },
+      {
+        area: "Executive Coordination",
+        summary: "Working alongside the executive committee to strengthen the club's technical community.",
+      },
+    ],
     skills: [
       "Technical Leadership",
       "Cybersecurity",
@@ -100,6 +275,28 @@ export const EXPERIENCE: Experience[] = [
       "Collaborative Projects",
       "Hands-on Learning",
       "Technology Initiatives",
+    ],
+    links: [
+      {
+        label: "Explore Official Club Website",
+        url: "https://cybernexuswoxsen.vercel.app/",
+      },
+      {
+        label: "About Cyber Nexus",
+        url: "https://cybernexuswoxsen.vercel.app/about",
+      },
+      {
+        label: "Technical Domains",
+        url: "https://cybernexuswoxsen.vercel.app/domains",
+      },
+      {
+        label: "Learning Academy",
+        url: "https://cybernexuswoxsen.vercel.app/learn",
+      },
+      {
+        label: "Events & Activities",
+        url: "https://cybernexuswoxsen.vercel.app/events",
+      },
     ],
     theme: "blue",
     icon: "CN",

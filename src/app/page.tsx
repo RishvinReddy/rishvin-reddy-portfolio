@@ -54,7 +54,7 @@ import type { Metadata } from 'next';
 
 export const metadata: Metadata = {
   title: "Erolla Rishvin Reddy | Software Engineer & Founder of Rishvin Labs",
-  description: "Official portfolio of Erolla Rishvin Reddy, a B.Tech Computer Science student at Woxsen University. Founder of Rishvin Labs, Pegasystems Intern, and Co-Inventor of a Government of India IoT Design Patent. Expertise in Cybersecurity, IoT, Blockchain, and Full-Stack Engineering.",
+  description: "Official portfolio of Erolla Rishvin Reddy, a B.Tech Computer Science student at Woxsen University. Founder of Rishvin Labs, Pegasystems Intern, and Co-Inventor of a Government of India IoT Design Patent. Expertise in Cybersecurity, IoT, Blockchain, and Full-Stack Engineering. Rishvin Reddy also serves as Technical Lead at Cyber Nexus Club, Woxsen University, a student-led technical community focused on cybersecurity, blockchain, Internet of Things, software engineering, hands-on learning, and technical research.",
   keywords: [
     "Rishvin Reddy", "Erolla Rishvin Reddy", "Rishvin Reddy Portfolio",
     "Founder Rishvin Labs", "Rishvin Labs Founder", "Software Engineer India",
@@ -168,11 +168,23 @@ export const metadata: Metadata = {
     "iStudio Certificate of Training",
     "Dr Malli Rajeswara Rao",
     "Dr. N. Karthick",
-    "Dr.N.KARTHICK., Ph.D"
+    "Dr.N.KARTHICK., Ph.D",
+    "Cyber Nexus Woxsen",
+    "Woxsen Cyber Nexus",
+    "Cyber Nexus Technical Community",
+    "Cyber Nexus Woxsen University Official Website",
+    "Rishvin Reddy Cyber Nexus",
+    "Rishvin Reddy Technical Lead",
+    "Technical Lead Cyber Nexus Woxsen University",
+    "CTF Competitions",
+    "Digital Forensics",
+    "Smart Contract Auditing",
+    "Firmware Analysis",
+    "Experimental Laboratories"
   ],
   openGraph: {
     title: "Erolla Rishvin Reddy | Software Engineer & Founder of Rishvin Labs",
-    description: "Official portfolio of Erolla Rishvin Reddy, a B.Tech Computer Science student at Woxsen University. Founder of Rishvin Labs, Pegasystems Intern, and Co-Inventor of a Government of India IoT Design Patent.",
+    description: "Official portfolio of Erolla Rishvin Reddy, a B.Tech Computer Science student at Woxsen University. Founder of Rishvin Labs, Pegasystems Intern, and Co-Inventor of a Government of India IoT Design Patent. Technical Lead at Cyber Nexus Club, Woxsen University.",
     url: "https://rishvinreddy.vercel.app/",
     siteName: "Rishvin Reddy Engineering Portfolio",
     images: [
@@ -433,7 +445,14 @@ export default async function Home() {
               "memberOf": {
                 "@type": "Organization",
                 "name": "Cyber Nexus Club, Woxsen University",
-                "description": "Technical Lead"
+                "url": "https://cybernexuswoxsen.vercel.app/",
+                "description": "A student-led technical community at Woxsen University exploring cybersecurity, blockchain, Internet of Things, and software engineering through hands-on learning, research, and collaboration."
+              },
+              "affiliation": {
+                "@type": "Organization",
+                "name": "Cyber Nexus Club, Woxsen University",
+                "url": "https://cybernexuswoxsen.vercel.app/",
+                "description": "Technical Lead — student-led technical community at Woxsen University focused on cybersecurity, blockchain, Internet of Things, and research & engineering."
               },
               "alumniOf": {
                 "@type": "CollegeOrUniversity",

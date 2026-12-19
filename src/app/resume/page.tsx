@@ -87,7 +87,13 @@ export const metadata: Metadata = {
     "Erolla Rishvin Reddy Qualifications",
     "Hire Rishvin",
     "Rishvin Reddy Contact Info",
-    "Rishvin Reddy PDF Resume"
+    "Rishvin Reddy PDF Resume",
+    "Cyber Nexus Woxsen",
+    "Rishvin Reddy Cyber Nexus",
+    "Cyber Nexus Technical Community",
+    "CTF Competitions",
+    "Smart Contract Auditing",
+    "Firmware Analysis"
   ],
   authors: [{ name: "Erolla Rishvin Reddy", url: "https://rishvinreddy.vercel.app" }],
   creator: "Erolla Rishvin Reddy",
@@ -307,7 +313,8 @@ export default function Resume() {
               "memberOf": {
                 "@type": "Organization",
                 "name": "Cyber Nexus Club, Woxsen University",
-                "description": "Technical Lead (Dec 2026 – Present)"
+                "url": "https://cybernexuswoxsen.vercel.app/",
+                "description": "Technical Lead (Dec 2026 – Present) — student-led technical community at Woxsen University focused on cybersecurity, blockchain, Internet of Things, and research & engineering."
               },
               "alumniOf": {
                 "@type": "CollegeOrUniversity",

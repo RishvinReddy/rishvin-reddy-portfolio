@@ -29,6 +29,9 @@ export const metadata: Metadata = {
     'Pegasystems National Internship Program 2026',
     'Internship Studio Web Design Intern',
     'Fiverr Freelance Full-Stack Developer',
+    'Cyber Nexus Woxsen',
+    'Cyber Nexus Technical Community',
+    'Rishvin Reddy Cyber Nexus',
   ],
   authors: [{ name: 'Erolla Rishvin Reddy', url: 'https://rishvinreddy.vercel.app' }],
   creator: 'Erolla Rishvin Reddy',
@@ -176,7 +179,9 @@ export default function LinkedInPage() {
                 memberOf: {
                   '@type': 'Organization',
                   name: 'Cyber Nexus Club, Woxsen University',
-                  description: 'Technical Lead',
+                  url: 'https://cybernexuswoxsen.vercel.app/',
+                  description:
+                    'Technical Lead — student-led technical community at Woxsen University focused on cybersecurity, blockchain, Internet of Things, and research & engineering.',
                 },
                 alumniOf: {
                   '@type': 'CollegeOrUniversity',

@@ -31,7 +31,9 @@ export const metadata: Metadata = {
     "Data Lake Solutions", "Datalake Techsol Pvt. Ltd.", "Cyber Nexus Club Woxsen University",
     "Technical Lead Cyber Nexus Club", "Contra Freelance Web Developer", "Truelancer.com",
     "Truelancer Freelance Full-Stack Software Developer", "Internship Studio", "SmartBridge",
-    "Agentic AI", "SaaS Solutions", "Local-LLM Workflows"
+    "Agentic AI", "SaaS Solutions", "Local-LLM Workflows",
+    "Cyber Nexus Woxsen", "Rishvin Reddy Cyber Nexus", "Cyber Nexus Technical Community",
+    "CTF Competitions", "Digital Forensics", "Smart Contract Auditing"
   ],
   authors: [{ name: "Erolla Rishvin Reddy", url: "https://rishvinreddy.vercel.app" }],
   creator: "Erolla Rishvin Reddy",
